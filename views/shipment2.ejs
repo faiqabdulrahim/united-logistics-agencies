@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head') %>
+  <title>Shipment 2 Details | United Logistics Agencies</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" type="image/png" href="/images/United Logistics Agencies Logo.png">
+</head>
+<body class="bg-white text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-white border-b border-gray-200 shadow-sm">
+    <div class="container mx-auto flex items-center justify-between px-6 py-4">
+      <a href="/" class="flex items-center space-x-2">
+        <img src="/images/United Logistics Agencies Logo.png" alt="ULA Logo" class="h-8 w-8">
+        <span class="font-bold text-lg text-gray-900">United Logistics Agencies</span>
+      </a>
+      <ul class="hidden md:flex space-x-8 font-medium text-gray-700">
+        <li><a href="/" class="hover:text-black">Home</a></li>
+        <li><a href="/about" class="hover:text-black">About</a></li>
+        <li><a href="/shipments" class="hover:text-black">Shipments</a></li>
+        <li><a href="/contact" class="hover:text-black">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Shipment Section -->
+  <section class="min-h-screen flex flex-col md:flex-row items-center justify-center py-16 px-6 md:px-20 gap-10">
+    
+    <div class="flex-1">
+      <img src="/images/harbor-at-sunset-stockcake.jpg" alt="Shipment 2"
+           class="rounded-lg shadow-md w-full h-80 md:h-[400px] object-cover hover:scale-105 transition duration-500">
+    </div>
+
+    <div class="flex-1 text-center md:text-left">
+      <h1 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+        Shipment 2 — Heavy Transformers
+      </h1>
+      
+     <p class="text-gray-700 text-lg mb-4">
+  United Logistics Agencies successfully handled the transportation of 
+  <strong>high-value electronic equipment</strong> via air cargo from Shenzhen, China to Karachi, Pakistan. 
+  The shipment was categorized as urgent and required special arrangements to ensure speed, 
+  safety, and reliability throughout the journey.
+</p>
+
+<p class="text-gray-700 text-lg mb-4">
+  Each unit was <strong>professionally packaged with anti-static and shock-resistant materials</strong> 
+  to safeguard sensitive components against vibration, humidity, and sudden movements.  
+  Our team coordinated with airline partners for priority loading, minimizing handling delays. 
+</p>
+
+<p class="text-gray-700 text-lg mb-4">
+  The cargo underwent <strong>expedited customs clearance</strong> with our in-house compliance experts, 
+  ensuring seamless documentation and regulatory approval within hours of arrival. 
+</p>
+
+<p class="text-gray-700 text-lg mb-6">
+  To provide full visibility, clients were given access to the 
+  <strong>GAMA Tracking System</strong>, allowing them to monitor the shipment’s location, 
+  condition, and estimated time of delivery in real-time.  
+  This project reflects ULA’s commitment to handling <strong>time-critical shipments</strong> 
+  with unmatched precision.
+</p>
+
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+        <a href="/" class="px-6 py-2 bg-gray-900 hover:bg-black text-white rounded-md font-medium shadow">⬅ Back to Home</a>
+        <a href="/contact" class="px-6 py-2 bg-gray-700 hover:bg-gray-800 text-white rounded-md font-medium shadow">📧 Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <%- include('partials/footer') %>
+</body>
+</html>

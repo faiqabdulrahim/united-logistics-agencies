@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head') %>
+  <title>Shipment 1 Details | United Logistics Agencies</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/images/United Logistics Agencies Logo.png">
+</head>
+<body class="bg-white text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-white border-b border-gray-200 shadow-sm">
+    <div class="container mx-auto flex items-center justify-between px-6 py-4">
+      <!-- Logo -->
+      <a href="/images/ChatGPT Image Sep 11, 2025, 10_08_11 PM.png" class="flex items-center space-x-2">
+        <img src="/images/United Logistics Agencies Logo.png" alt="ULA Logo" class="h-8 w-8">
+        <span class="font-bold text-lg text-gray-900">United Logistics Agencies</span>
+      </a>
+
+      <!-- Menu Links -->
+      <ul class="hidden md:flex space-x-8 font-medium text-gray-700">
+        <li><a href="/" class="hover:text-black transition">Home</a></li>
+        <li><a href="/about" class="hover:text-black transition">About</a></li>
+        <li><a href="/shipments" class="hover:text-black transition">Shipments</a></li>
+        <li><a href="/contact" class="hover:text-black transition">Contact</a></li>
+      </ul>
+
+      <!-- Mobile Menu Button -->
+      <button class="md:hidden focus:outline-none">
+        <svg class="w-6 h-6 text-gray-700" fill="none" stroke="currentColor" stroke-width="2"
+             viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round"
+                d="M4 6h16M4 12h16m-7 6h7" />
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Shipment Section -->
+  <section class="min-h-screen flex flex-col md:flex-row items-center justify-center py-16 px-6 md:px-20 gap-10">
+    
+    <!-- Shipment Image -->
+    <div class="flex-1">
+      <img src="/images/bernd-dittrich-sZpyfXXIivQ-unsplash.jpg" 
+           alt="Shipment Image"
+           class="rounded-lg shadow-md w-full h-80 md:h-[400px] object-cover hover:scale-105 transition duration-500">
+    </div>
+
+    <!-- Shipment Description -->
+    <div class="flex-1 text-center md:text-left">
+      <h1 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+        Shipment 1 — Break Bulk CO₂ Tanks
+      </h1>
+      
+      <p class="text-gray-700 text-lg leading-relaxed mb-4">
+        United Logistics Agencies successfully managed the shipment of oversized CO₂ tanks, transported as break bulk cargo. 
+        Due to their size and sensitivity, this project required **careful planning, safety measures, and experienced handling** at every stage.
+      </p>
+
+      <p class="text-gray-700 text-lg leading-relaxed mb-4">
+        Each tank was **professionally packaged, lifted with precision equipment, and securely fastened** 
+        using approved methods to ensure safety during transit. Our experts followed strict international standards for hazardous cargo handling.  
+      </p>
+
+      <p class="text-gray-700 text-lg leading-relaxed mb-4">
+        Clients were provided with real-time monitoring through the <strong>GAMA Tracking System</strong>, 
+        allowing them to track the shipment’s location, condition, and progress at all times.  
+      </p>
+
+      <p class="text-gray-700 text-lg leading-relaxed mb-8">
+        This project demonstrates ULA’s expertise in managing **challenging break bulk shipments**, 
+        ensuring safe, timely, and reliable delivery ready for industrial use.  
+      </p>
+
+      <!-- Action Buttons -->
+      <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+        <a href="/" 
+           class="px-6 py-2 bg-gray-900 hover:bg-black text-white rounded-md font-medium shadow transition">
+          ⬅ Back to Home
+        </a>
+        <a href="/contact" 
+           class="px-6 py-2 bg-gray-700 hover:bg-gray-800 text-white rounded-md font-medium shadow transition">
+          📧 Contact Us
+        </a>
+      </div>
+    </div>
+
+  </section>
+
+  <%- include('partials/footer') %>
+</body>
+</html>
